@@ -1,0 +1,106 @@
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#003366;
+    color:white;
+}
+
+/* TOPO */
+.topo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#002244;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-area img{
+    width:60px;
+}
+
+.logo-area span{
+    font-size:24px;
+    font-weight:bold;
+    color:yellow;
+}
+
+/* MENU */
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.main{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.main-texto{
+    max-width:500px;
+}
+
+.main-texto h1{
+    font-size:45px;
+}
+
+.main-texto p{
+    margin-top:15px;
+    line-height:1.6;
+}
+
+/* BOTÃO */
+.botao{
+    display:inline-block;
+    margin-top:20px;
+    background:yellow;
+    color:black;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+/* CARD DA IMAGEM */
+.apresentacao{
+    background:#002244;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    width:300px;
+}
+
+.apresentacao img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* SOBRE */
+.conteudo{
+    padding:50px;
+}
+
+.texto{
+    background:#002244;
+    padding:25px;
+    border-radius:20px;
+}
